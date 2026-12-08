@@ -1,4 +1,4 @@
-# Dual‑Boot Fortnite + EAC con CachyOS Secure Boot + GRUB (Arch Linux)
+# Dual‑Boot Fortnite + EAC con CachyOS Secure Boot + GRUB para Arch Linux
 
 ## One‑shot EAC entry (GRUB → firmware → systemd‑boot)
 
